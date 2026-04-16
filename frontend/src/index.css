@@ -1,0 +1,82 @@
+:root {
+  --bg: #000000;
+  --surface: #1e1e1e;
+  --surface-hover: #2a2a2a;
+  --text: #fdfdf5;
+  --text-muted: #8a8a8a;
+  --accent: #fdfdf5;
+  --accent-dim: #e8e8dc;
+  --on-accent: #0a0a0a;
+  --border: rgba(253, 253, 245, 0.08);
+  --danger: #e57373;
+  --focus-ring: 0 0 0 2px rgba(253, 253, 245, 0.35);
+  --radius: 14px;
+  --space: 1rem;
+  font-size: 100%;
+}
+
+[data-theme="light"] {
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --surface-hover: #f0f0ec;
+  --text: #0a0a0a;
+  --text-muted: #6b6b6b;
+  --accent: #0a0a0a;
+  --accent-dim: #1a1a1a;
+  --on-accent: #fdfdf5;
+  --border: rgba(10, 10, 10, 0.08);
+  --danger: #c62828;
+  --focus-ring: 0 0 0 2px rgba(10, 10, 10, 0.25);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
